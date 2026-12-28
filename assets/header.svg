@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Gourab Das, Full Stack and GenAI Developer">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1b1f3b"/></linearGradient>
+<linearGradient id="ac" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+</defs>
+<style>
+text{font-family:Segoe UI,Helvetica,Arial,sans-serif}
+.m{font-family:Consolas,Menlo,monospace;font-size:22px;fill:#22d3ee}
+.r{opacity:0;animation:r 9s infinite}.a{opacity:1}
+@keyframes r{0%{opacity:0;transform:translateY(8px)}4%,29%{opacity:1;transform:translateY(0)}33%,100%{opacity:0}}
+.f{stroke-dasharray:6 10;animation:f 1.5s linear infinite}
+@keyframes f{to{stroke-dashoffset:-32}}
+.p{animation:p 2.4s ease-in-out infinite}
+@keyframes p{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1000" height="300" rx="18" fill="url(#bg)"/>
+<text x="56" y="105" font-size="58" font-weight="700" fill="#fff">Gourab Das</text>
+<rect x="58" y="124" width="300" height="4" rx="2" fill="url(#ac)"/>
+<text x="56" y="172" font-size="24" fill="#c9d1d9">Full Stack Developer · GenAI Builder</text>
+<text class="m r a" x="56" y="228" style="animation-delay:0s">&gt; building RAG and agentic AI apps_</text>
+<text class="m r" x="56" y="228" style="animation-delay:3s">&gt; real-time systems with WebSockets_</text>
+<text class="m r" x="56" y="228" style="animation-delay:6s">&gt; shipping full-stack products_</text>
+<g fill="none" stroke="url(#ac)" stroke-width="2">
+<path class="f" d="M690 80 L800 150 L690 220"/><path class="f" d="M800 150 L920 150"/><path class="f" d="M690 80 L920 150 L690 220"/>
+</g>
+<g><circle cx="690" cy="80" r="34" fill="#161b22" stroke="url(#ac)" stroke-width="2"/><circle class="p" style="animation-delay:0.0s" cx="690" cy="80" r="41" fill="none" stroke="#22d3ee" opacity=".7"/><text x="690" y="85" text-anchor="middle" font-size="14" fill="#fff">React</text></g>
+<g><circle cx="690" cy="220" r="34" fill="#161b22" stroke="url(#ac)" stroke-width="2"/><circle class="p" style="animation-delay:0.6s" cx="690" cy="220" r="41" fill="none" stroke="#22d3ee" opacity=".7"/><text x="690" y="225" text-anchor="middle" font-size="14" fill="#fff">Node</text></g>
+<g><circle cx="800" cy="150" r="34" fill="#161b22" stroke="url(#ac)" stroke-width="2"/><circle class="p" style="animation-delay:1.2s" cx="800" cy="150" r="41" fill="none" stroke="#22d3ee" opacity=".7"/><text x="800" y="155" text-anchor="middle" font-size="14" fill="#fff">LLM</text></g>
+<g><circle cx="920" cy="150" r="34" fill="#161b22" stroke="url(#ac)" stroke-width="2"/><circle class="p" style="animation-delay:1.7999999999999998s" cx="920" cy="150" r="41" fill="none" stroke="#22d3ee" opacity=".7"/><text x="920" y="155" text-anchor="middle" font-size="14" fill="#fff">DB</text></g>
+</svg>

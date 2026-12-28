@@ -1,61 +1,118 @@
-<h1 align="center">GOURAB DAS</h1>
+<div align="center">
 
-<p align="center">
-  Berhampore, West Bengal, India &nbsp;|&nbsp; +91 7585814061 &nbsp;|&nbsp; <a href="mailto:gourab574@gmail.com">gourab574@gmail.com</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/gourab2005/">LinkedIn</a> &nbsp;|&nbsp; <a href="https://github.com/Gourab2005">GitHub</a>
-</p>
+<img src="assets/header.svg" alt="Gourab Das - Full Stack Developer and GenAI Builder" width="100%"/>
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/gourab2005/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dgourab574@gmail.com)
+[![npm](https://img.shields.io/badge/npm-genloader-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/genloader)
 
-## PROFESSIONAL SUMMARY
+**B.Tech IT, Netaji Subhash Engineering College · CGPA 8.22 · Class of 2027**
 
-Software Developer with hands-on experience engineering backend systems and Generative AI applications using JavaScript, TypeScript, Node.js, PostgreSQL, Redis, LangChain.js etc. Have experience architecting production infrastructure, integrating RAG workflows, and delivering end-to-end full-stack solutions across internship and freelance engagements.
+</div>
 
-## EDUCATION
+## ⚡ At a glance
 
-- **Netaji Subhash Engineering College** — Kolkata, India  
-  Bachelor of Technology in Information Technology (B.Tech IT) • **CGPA: 8.22 / 10.0** • *Expected 2027*
-- **Higher Secondary (Class XII) — WBCHSE** • **77.2%** • 2022
-- **Secondary Examination (Class X) — WBBSE** • **84.0%** • 2020
+| 🚀 500+ | ⏱️ 40% | 🌐 1,500+ | 🏆 Winner |
+|:---:|:---:|:---:|:---:|
+| concurrent live participants supported | less manual onboarding time | community members scaled from 0 | Binary 2.0 hackathon (Requestly track) |
 
-## TECHNICAL SKILLS
+## 🛠️ Tech stack
 
-- **Languages:** Java, JavaScript (ES6+), TypeScript, SQL, HTML5/CSS3
-- **Backend & System:** Node.js, Express.js, RESTful APIs
-- **Frontend & UI:** React.js, Next.js, Tailwind CSS, Axios
-- **Databases & Cache:** PostgreSQL, MongoDB, Redis
-- **AI & Machine Learning:** RAG Pipelines, LangChain.js, Vector Databases (Qdrant, Pinecone), LLM Integration, Agentic AI
-- **Tools & Platforms:** Docker, Git, GitHub Actions (CI/CD), Postman, Render, Vercel, Cloudinary, Azure
-- **Core Fundamentals:** Data Structures & Algorithms (DSA), OOP, Database Management Systems (DBMS)
+<div align="center">
 
-## WORK EXPERIENCE
+<img src="https://skillicons.dev/icons?i=java,js,ts,html,css,react,nextjs,tailwind,threejs&perline=9" alt="Java, JavaScript, TypeScript, HTML, CSS, React, Next.js, Tailwind, Three.js"/>
 
-### Aecho.ai — Full Stack Developer Intern (Nov 2025 – Feb 2026)
-*Remote • Full-stack engineering, Real-time telemetry & AI integrations*
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,redis,firebase,docker,git,githubactions,postman,vercel&perline=11" alt="Node.js, Express, PostgreSQL, MongoDB, Redis, Firebase, Docker, Git, GitHub Actions, Postman, Vercel"/>
 
-- Constructed real-time telemetry and event infrastructure using **WebSockets** and Node.js, supporting 500+ concurrent live participants during high-traffic sessions.
-- Architected centralized user activity tracking system as a plug-and-play module for seamless integration across multiple web platforms.
-- Built an autonomous profile-editing assistant with LLM APIs, decreasing manual user onboarding time by 40%.
+</div>
 
-### Freelance Full Stack Developer (2024 – 2025)
-*Client Engagements: Bihonginee & ArchTales • Node.js, React, Next.js, Firebase, Express, Cloudinary*
+- **AI / ML:** RAG pipelines · LangChain.js · Qdrant · Pinecone · LLM integration · Agentic AI
+- **Backend:** REST APIs · WebSockets · SQL
+- **Tools:** Render · Cloudinary · Axios
+- **Fundamentals:** DSA · OOP · DBMS
 
-- Built and deployed a full-stack travel agency platform for **Bihonginee** that handles website data management, catalog controls, and over 100 monthly bookings. (available at [bihonginee.in](https://bihonginee.in))
-- Developed **ArchTales**, a portfolio website for an architect featuring a project showcase, an integrated blog, and a contact form, complete with an administrative dashboard to manage blog posts, upload new works, and review client inquiries. (available at [archtalesbyak.in](https://archtalesbyak.in))
-- Configured Edge CDN caching and asset minification, accelerating page load speeds by 35% and raising Google Lighthouse scores to 92+.
+## 🚀 Featured projects
 
-## KEY TECHNICAL PROJECTS
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### YTCert — AI Video Course Certification Platform ([ytcert.vercel.app](https://ytcert.vercel.app))
-*React.js, Node.js, Express.js, PostgreSQL, MongoDB, Redis, LangChain.js, Groq API, Google OAuth*
+### 🎓 [YTCert](https://ytcert.vercel.app/)
+**AI video course certification platform**
 
-- Engineered an ingestion pipeline parsing 50k+ transcript token via **LangChain.js** to generate structured 5-module curricula and automated exams.
-- Decoupled inference workloads using a **Redis** message broker to prevent HTTP timeouts, sustaining 99% job completion rates.
-- Configured a round-robin key rotator across distributed Groq endpoints, preventing 429 rate-limit errors while sustaining 30+ requests/min.
-- Structured a dual-database persistence layer: stored tamper-proof credential records in **PostgreSQL** while persisting schema-free lecture notes in **MongoDB**.
+- Turns 50k+ transcript tokens into 5-module curricula and exams
+- Redis queue + Groq key rotation, 99% job completion
+- PostgreSQL for credentials, MongoDB for notes
 
-### Genloader — Lightweight Document Loaders for GenAI ([npmjs.com/package/genloader](https://www.npmjs.com/package/genloader))
-*TypeScript, Node.js (ESM), GenAI, RAG Data Ingestion*
+`React` `Node` `PostgreSQL` `MongoDB` `Redis` `LangChain.js`
 
-- Authored and published an open-source npm library standardizing multimodal document ingestion into unified interfaces for RAG pipelines and LLM workflows.
-- Implemented source-specific loaders (PDF, DOCX, CSV, JSON, TXT, Web).
-- Designed an extensible abstract BaseLoader architecture enabling developers to implement custom extraction pipelines with strict TypeScript type safety.
+[**🔗 Live demo**](https://ytcert.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 [Devhoper](https://devhoper.app/)
+**Interactive developer learning platform**
+
+- AI code evaluation with debugging feedback and scores
+- AI tutor and multimodal mock interviewer
+- 3D skyline leaderboard built with Three.js
+
+`React` `Node` `PostgreSQL` `Redis` `Firestore` `Three.js`
+
+[**🔗 Live demo**](https://devhoper.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📦 [Genloader](https://www.npmjs.com/package/genloader)
+**Open-source npm library for RAG ingestion**
+
+- Loads PDF, DOCX, CSV, JSON, TXT and web content
+- Extensible, type-safe `BaseLoader` design
+
+```bash
+npm install genloader
+```
+
+[**🔗 View on npm**](https://www.npmjs.com/package/genloader)
+
+</td>
+<td width="50%" valign="top">
+
+### 💼 Client work
+**Freelance, 2024 – 2025**
+
+- [**Bihonginee**](https://bihonginee.in): travel agency platform, 100+ monthly bookings
+- [**ArchTales**](https://archtalesbyak.in): architect portfolio with blog and admin dashboard
+- 35% faster page loads, Lighthouse 92+
+
+`React` `Next.js` `Node` `Firebase`
+
+</td>
+</tr>
+</table>
+
+## 💼 Experience
+
+**Full Stack Developer Intern · Aecho.ai** (Remote, Nov 2025 – Feb 2026)
+- Built real-time telemetry with WebSockets and Node.js
+- Designed a plug-and-play user activity tracking module
+- Built an LLM-powered profile-editing assistant
+
+## 🏅 Leadership and achievements
+
+- 🏆 **Hackathon winner:** built *2nd Brain*, a RAG assistant with daily summaries
+- 🌱 **Community Builder, Sourcify:** led 15 organizers across hackathons
+- 🧩 **Technical Coordinator, Phoenix (NSEC Tech Club):** college fest portals
+- ⭐ **Top 10 contributor:** GDG NSEC Winter of Code 2024
+
+<div align="center">
+
+### 🤝 Open to software engineering opportunities
+
+[Let's connect on LinkedIn](https://www.linkedin.com/in/gourab2005/)
+
+</div>
